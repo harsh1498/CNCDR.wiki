@@ -7,7 +7,6 @@ This web app will be submitted to IBM's The Call for Code 2019 Global Challenge-
 # Goals and Non-Goals
 # Milestones
 # Existing Solutions
-Currently, there are numerous solutions addressing healthcare concerns such as the open source electronic health record system and cloud-based solutions to lower barriers of interoperability. 
 # Proposed Solution
 # Alternative Solutions
 # Impact
