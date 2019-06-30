@@ -34,4 +34,5 @@ We plan to develop a web based application that will allow for users with intern
 # Impact
 Often, post-disaster relief from federal agencies and third parties comes way too late. (7,200 military personnel have made it to Puerto Rico 2 weeks after landfall compared to the 8,000 that have made it to Haiti within 2 days). This web app’s goal would be to empower local communities to organize their own relief efforts until more outside help arrives. 
 # Open Questions
+Since this web app relies on internet access, we are still looking for solutions on how to overcome this barrier if an disaster-affected community did not have internet access. 
 # Detailed Scoping and Timeline 
