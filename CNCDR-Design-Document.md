@@ -19,7 +19,7 @@ Non-Goals:
 * Track and manage donation allocation
  
 # Milestones
-|||
+|Date|Accomplishment|
 |-|-|
 |July 13, 2019|Have a system with the different user types and have all the models completed|
 |July 31, 2019|Complete the progress tracking capabilities on the webapp|
