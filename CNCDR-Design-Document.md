@@ -32,5 +32,6 @@ Most solutions addressing community-led natural disaster efforts are mostly prev
 We plan to develop a web based application that will allow for users with internet access to communicate and maintain order in the local communities. This software will allow users to sign up to a community as a volunteer, organizer, or victim. Users will be able to register communities. Organizers will define lacking resources such as water, power, food etc. Organizers will be able to assign specific tasks to specific users, create issues and communicate directly with the volunteers. Volunteers will be able to view assignments, update progress of the task, and communicate with their task assigner. Victims will be able to post to community boards and request assistance. They will have the means to communicate with their organizers and volunteers that are assigned to their topics. 
 # Alternative Solutions
 # Impact
+Often, post-disaster relief from federal agencies and third parties comes way too late. (7,200 military personnel have made it to Puerto Rico 2 weeks after landfall compared to the 8,000 that have made it to Haiti within 2 days). This web app’s goal would be to empower local communities to organize their own relief efforts until more outside help arrives. 
 # Open Questions
 # Detailed Scoping and Timeline 
