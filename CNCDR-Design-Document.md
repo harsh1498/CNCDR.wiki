@@ -27,6 +27,7 @@ Non-Goals:
 |August 24, 2019|Complete the Scrum like functionality and the UI design|
 
 # Existing Solutions
+Most solutions addressing community-led natural disaster efforts are mostly preventative guidelines issued from organizations such as FEMA. These guidelines generally advise communities to initiate conversations around natural disaster preparedness early through participation in community forums or groups. Current technological solutions address other aspects of natural disaster relief such as maintaining access to health records or delivering broadband connections such as the electronic health record system (EHR) and Google's loon. 
 # Proposed Solution
 We plan to develop a web based application that will allow for users with internet access to communicate and maintain order in the local communities. This software will allow users to sign up to a community as a volunteer, organizer, or victim. Users will be able to register communities. Organizers will define lacking resources such as water, power, food etc. Organizers will be able to assign specific tasks to specific users, create issues and communicate directly with the volunteers. Volunteers will be able to view assignments, update progress of the task, and communicate with their task assigner. Victims will be able to post to community boards and request assistance. They will have the means to communicate with their organizers and volunteers that are assigned to their topics. 
 # Alternative Solutions
