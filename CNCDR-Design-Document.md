@@ -5,9 +5,30 @@ We plan to develop a web app that will allow communities to register and manage 
 # Context
 This web app will be submitted to IBM's The Call for Code 2019 Global Challenge-- a worldwide developer competition promoting technological solutions to tackle natural disaster issues. We hope this tool can inspire future innovations designed for positive social impact.
 # Goals and Non-Goals
+This project will tackle the recovery efforts on a local community level. We however will not be tackling the large scale distribution of resources to the disaster locations nor will we tackle the donations collection efforts.
+Goals:
+* Allow communities to register as victims, volunteers, and organizers. 
+* Allow the tracking and allocation of local resources
+* Allow the ability to push notifications to and from all user types
+* Develop a method of tracking progress
+* Issue assigning / Issue tracking (Scrum type)
+* Do data analysis on all communities registered and track their progress on a large scale map
+
+Non-Goals:
+* Track Donations and manage donations
+* Track and manage donation allocation
+ 
 # Milestones
+|||
+|-|-|
+|July 13, 2019|Have a system with the different user types and have all the models completed|
+|July 31, 2019|Complete the progress tracking capabilities on the webapp|
+|August 10, 2019|Complete the communication features for all users to communicate to each other|
+|August 24, 2019|Complete the Scrum like functionality and the UI design|
+
 # Existing Solutions
 # Proposed Solution
+We plan to develop a web based application that will allow for users with internet access to communicate and maintain order in the local communities. This software will allow users to sign up to a community as a volunteer, organizer, or victim. Users will be able to register communities. Organizers will define lacking resources such as water, power, food etc. Organizers will be able to assign specific tasks to specific users, create issues and communicate directly with the volunteers. Volunteers will be able to view assignments, update progress of the task, and communicate with their task assigner. Victims will be able to post to community boards and request assistance. They will have the means to communicate with their organizers and volunteers that are assigned to their topics. 
 # Alternative Solutions
 # Impact
 # Open Questions
